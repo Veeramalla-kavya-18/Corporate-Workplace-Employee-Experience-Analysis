@@ -1,0 +1,9 @@
+Analysis Area,Finding
+Dataset,400 companies and 13 columns were analyzed.
+Overall Rating,Average overall rating is 3.77.
+Employee Experience,Work-Life Balance average is 3.68.
+Strongest Association,Skill Development has the strongest Spearman correlation (0.786).
+Second Strongest Association,Work-Life Balance correlation is 0.768.
+Third Strongest Association,Job Security correlation is 0.683.
+Company Size,No statistically significant rating difference was found across the included employee-size groups.
+Outlier Analysis,Potential outliers were inspected and retained.
